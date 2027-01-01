@@ -100,7 +100,7 @@ public:
 
         g.setColour (juce::Colour (0x66ff5ca8));
         for (auto r : regions)
-            g.fillRect (area.getX() + r.getStart() * area.getWidth() / len, (float) area.getY(),
+            g.fillRect ((float) (area.getX() + r.getStart() * area.getWidth() / len), (float) area.getY(),
                         r.getLength() * area.getWidth() / (float) len, (float) area.getHeight());
 
         g.setColour (juce::Colour (0xff7fe3d4));
